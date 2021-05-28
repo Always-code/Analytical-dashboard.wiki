@@ -1,4 +1,4 @@
-# Analytical dashboard for condition monitoring of machines
+# Overview
 
 This document explains the python code required to build and run the analytical dashboard in python. This document also explains the layout and user-interactive elements in the analytical dashboard. To build and run the dashboard refer to the user guide provided with this demo.
 
@@ -9,6 +9,19 @@ This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. 
 * app.py defines resources for **Representational State Transfer (REST)** server.
 * api.py accesses REST server on Heroku cloud application. 
 * dashboard.py designs and builds the dashboard. 
+
+The demo is divided into 3 steps to facilitate conceptual understanding. Following are the 3 steps:
+1. Publish and subscribe
+> * createtable.py
+> * publish.py
+> * subscribe.py
+
+2. Implement REST server
+> * app.py
+> * api.py
+
+3. Implement dashboard
+> * dashboard.py
 
 **NOTE:** _.gitignore_ and _requirements.txt_ are files required to deploy the demo on Heroku cloud.
 _.gitignore_ contains folders and files that should be ignored while deploying the demo on Heroku cloud. Heroku application reads this file and ignores the content in it. _requirements.txt_ contains all python libraries required to run the demo. Heroku application reads this file and installs the python libraries in it.
