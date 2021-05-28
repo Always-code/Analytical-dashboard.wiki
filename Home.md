@@ -2,7 +2,7 @@
 
 This document explains the python code required to build and run the analytical dashboard in python. This document also explains the layout and user-interactive elements in the analytical dashboard. To build and run the dashboard refer to the user guide provided with this demo.
 
-This demo contains 6 python files. Each python file is a python code that accomplishes a specific function, explained as follows:
+This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. This demo contains 6 python files. Each python file is a python code that accomplishes a specific function, explained as follows:
 * createtable.py creates a data table in PostgreSQL database. 
 * publish.py reads temperature, pressure, humidity, roll, pitch and yaw values from Raspberry Pi-4 controller.
 * subscribe.py collects temperature, pressure, humidity, roll, pitch and yaw values from **Message Queuing Telemetry Transport (MQTT)** broker and sends the values to data table in PostgreSQL database.
