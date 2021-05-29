@@ -15,6 +15,9 @@ This section explains the implementation of resources for REST API and steps to 
 > > > Select all values from data table in PostgreSQL database. 
 > > * _class MachineDataLast_
 > > > Select last 200 values from data table in PostgreSQL database.
-  
-> > > **NOTE:** _All_, _MachineData_ and _MachineDataLast_ are class names. You can select class names based on your choice. 
 > 4. Add resources to REST API using _add_resource_ method. For more information on adding resources to API, visit _https://flask-restful.readthedocs.io/en/latest/api.html_
+
+> > **NOTE:** _All_, _MachineData_ and _MachineDataLast_ are class names. You can select class names based on your choice. 
+
+### api.py
+* This python code is written in Visual Studio Code IDE.
