@@ -4,4 +4,5 @@ This section explains the implementation of resources for REST API and steps to 
 
 ### app.py
 * This python code is written in Visual Studio Code IDE.
-* This code 
+* This code defines 2 resources for REST API.
+* 
