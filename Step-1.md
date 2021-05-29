@@ -16,8 +16,9 @@ This section explains 3 python codes required to complete step 1.
 * This python code reads temperature, pressure, humidity, roll, pitch and yaw values from Sense-Hat module.
 * In this code, following steps are completed:
 > * Import _paho.mqtt.client_, _random_, _time_, _datetime_, _json_ and _sense_hat_ python libraries. For more information on paho, visit _https://www.eclipse.org/paho/_. For more information on Sense-Hat, visit _https://pythonhosted.org/sense-hat/_
-> * Connect to Hive MQTT broker.
-> * Define MQTT client.
+> * Define MQTT broker.
+> * Define MQTT client. This is the client on the publisher side. 
+> * Connect MQTT client to MQTT broker.
 > * Read temperature, pressure, humidity, roll, pitch and yaw values from Sense-Hat module as a python object. 
 > * Covert the python object into json string and publish data to MQTT broker. 
 
@@ -25,3 +26,16 @@ This section explains 3 python codes required to complete step 1.
 
 ### subscribe.py
 * This code is written in Visual Studio Code IDE.
+* This python code takes temperature, pressure, humidity, roll, pitch and yaw values from MQTT broker and sends the values to data table in PostgreSQL database. 
+* In this code, following steps are completed:
+> * Import _paho.mqtt.client_, _random_, _time_, _datetime_, _json_ and _sense_hat_ python libraries. For more information on paho, visit _https://www.eclipse.org/paho/_. For more information on Sense-Hat, visit _https://pythonhosted.org/sense-hat/_
+> * Define MQTT broker.
+> * Define MQTT client. This is the client on the subscriber side.
+> * Connect MQTT client to MQTT broker.
+> * Implement 3 callbacks, explained as follows:
+> > 1. _client.on_connect_
+> > > This function prints a message when subscriber side client connection is established with MQTT broker. 
+> > 2. _client.on_log_
+> > > After subscriber side client connection is established with MQTT broker, a log is generated. This log contains information related to MQTT communication protocol. The _on_log_ function prints this information. 
+> > 3. _client.on_message_
+> > > This function takes json data from MQTT broker, converts it into python object and inserts the data into data table in PostgreSQL database. 
