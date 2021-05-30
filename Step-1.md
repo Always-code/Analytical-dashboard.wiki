@@ -32,18 +32,12 @@ This section explains 4 python codes required to complete step 1.
 > 2. Define MQTT broker.
 > 3. Define MQTT client. This is the client on the subscriber side.
 > 4. Connect MQTT client to MQTT broker.
-> 5. Implement 3 callback functions, explained as follows:
-> > 1. _client.on_connect_
-> > > This function prints a message when subscriber side client connection is established with MQTT broker. 
-> > 2. _client.on_log_
-> > > After subscriber side client connection is established with MQTT broker, a log is generated. This log contains information related to MQTT communication protocol. The _on_log_ function prints this information. 
-> > 3. _client.on_message_
-> > > This function takes json data from MQTT broker, converts it into python object and inserts the data into data table in PostgreSQL database.
+> 5. Implement 3 callback functions (_on_connect_, _on_log_, _on_message_). For more information on these functions, refer section 'Functions and API' in this document.
 > 6. Call _client.loop_start_ function
 > 7. Subscribe to MQTT topic
 > 8. Call _client.loop_stop_ function
 
->**Note:** For more information on MQTT callbacks, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
+>**NOTE:** For more information on MQTT callbacks, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
 
 ### apiHandler.py
 * This python code is written in Visual Studio Code IDE.
@@ -52,7 +46,5 @@ This section explains 4 python codes required to complete step 1.
 > 1. Import _flask, flask_restful, psycopg2, pandas, paho.mqtt.client_ python libraries.
 > 2. Connect to PostgreSQL database using _psycopg2.connect_ function. For more information on this function, visit _https://www.psycopg.org/docs/connection.html_
 > 3. Define Flask application.
-> 4. Define 3 classes inherited from parent class 'Resource', explained as follows:
-> > 1.
-> > 2.
-> > 3.
+> 4. Define 3 classes (_AllResourceEndpoints_, _MachineData_, _MachineDataLast_) inherited from parent class 'Resource'. For more information on these classes, refer section 'Functions and API' in this document.
+> 5. Add resources to API.  
