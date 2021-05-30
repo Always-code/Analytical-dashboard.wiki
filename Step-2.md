@@ -1,6 +1,6 @@
-# Implement REST server
+# Client side application
 
-This section explains the implementation of resources for REST API and steps to access REST server on Heroku cloud application. 
+This section  
 
 ### app.py
 * This python code is written in Visual Studio Code IDE.
