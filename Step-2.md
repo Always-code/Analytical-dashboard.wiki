@@ -1,6 +1,9 @@
 # Client side application
 
-This section  
+This section 
 
-### api.py
+### dataRetriever.py
 * This python code is written in Visual Studio Code IDE.
+* 
+
+### dashboard.py
