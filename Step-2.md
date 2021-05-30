@@ -7,6 +7,12 @@ This section explains 2 python codes required to implement step 2.
 * In this code, following steps are completed:
 > 1. Import _pandas, psycopg2, requests, json_ python libraries. 
 > 2. Define your Heroku domain name. 
-> 3. Define functions to retrieve data from data table in PostgreSQL database, explained as follows:
+> 3. Implement 2 functions, explained as follows:
+> > 1. _sensorData_
+> > >  
+> > 2. _sensorData200_
+> > >  
+
+**> > NOTE:** _sensorData_ and _sensorData200_ are function names. You can choose your own function names.  
 
 ### dashboard.py
