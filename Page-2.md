@@ -1,4 +1,4 @@
-# Server side implementation
+# Step 1 - Server side implementation
 
 This section explains 4 python codes required to complete step 1. 
 
