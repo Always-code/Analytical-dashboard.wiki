@@ -9,7 +9,7 @@ This section explains 4 python codes required to complete step 1.
 > 1. Import _psycopg2_ python library. This library is the PostgreSQL database adaptor for python programming language. 
 > 2. Connect to PostgreSQL database with _sslmode_ = 'require'. Visit _https://www.postgresql.org/docs/current/ssl-tcp.html_ for more information on **Secured Sockets Layer (SSL)** modes in PostgreSQL.
 
-> **NOTE:** For more information on classes _psycopg2.connect_ and _psycopg2.cursor, visit _https://www.psycopg.org/docs/index.html_
+> >**NOTE:** For more information on classes _psycopg2.connect_ and _psycopg2.cursor, visit _https://www.psycopg.org/docs/index.html_
 
 ### publisher.py
 * This python code is written in Geany in VNC viewer. 
@@ -22,7 +22,7 @@ This section explains 4 python codes required to complete step 1.
 > 5. Read temperature, pressure, humidity, roll, pitch and yaw values from Sense-Hat module as a python object. 
 > 6. Covert the python object into json string and publish data to MQTT broker. 
 
-> **NOTE:** In this demo, **Quality of Service (qos)** level in MQTT is equal to 0. For more information on qos levels, visit _https://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels/_
+> >**NOTE:** In this demo, **Quality of Service (qos)** level in MQTT is equal to 0. For more information on qos levels, visit _https://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels/_
 
 ### subscriber.py
 * This python code is written in Visual Studio Code IDE.
@@ -37,7 +37,7 @@ This section explains 4 python codes required to complete step 1.
 > 7. Subscribe to MQTT topic
 > 8. Call _client.loop_stop_ function
 
->**NOTE:** For more information on MQTT callbacks, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
+> >**NOTE:** For more information on MQTT callbacks, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
 
 ### apiHandler.py
 * This python code is written in Visual Studio Code IDE.
