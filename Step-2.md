@@ -23,4 +23,4 @@ This section explains 2 python codes required to implement step 2.
 > 5. Declare variables........
 > 6. Define application layout using _app.layout_ based on the contents you want in your dashboard. For more information on dash application layouts, visit _https://dash.plotly.com/layout_
 > 7. Write a function to obtain current time in seconds. This is required because all parameters in this demo are plotted real-time against time. 
-> 8. Write required call-back functions based on user-interaction involved in your dashboard. In this demo, 6 call-back functions are written. For more information on these call-back functions, refer to 'Functions and API' section in this document.
+> 8. Write callback functions. In this demo, 6 callback functions are written. Callback functions are python functions that make dash applications interactive. For more information on the callback functions used in this demo, refer to 'Functions and API' section in this document. For more information on dash callback functions, visit _https://dash.plotly.com/basic-callbacks_
