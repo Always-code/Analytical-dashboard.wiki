@@ -32,7 +32,7 @@ This section explains 4 python codes required to complete step 1.
 > 2. Define MQTT broker.
 > 3. Define MQTT client. This is the client on the subscriber side.
 > 4. Connect MQTT client to MQTT broker.
-> 5. Implement 3 callbacks, explained as follows:
+> 5. Implement 3 callback functions, explained as follows:
 > > 1. _client.on_connect_
 > > > This function prints a message when subscriber side client connection is established with MQTT broker. 
 > > 2. _client.on_log_
@@ -47,17 +47,12 @@ This section explains 4 python codes required to complete step 1.
 
 ### apiHandler.py
 * This python code is written in Visual Studio Code IDE.
-* This code defines 2 resources for REST API.
+* This code defines 3 API resources.
 * In this code, following steps are completed:
-> 1. Import _flask, flask_restful, psycopg2, pandas, os, paho.mqtt.client_ python libraries.
-> 2. Initialize the demo using flask application
-> 3. Define 3 classes of type 'Resource' as follows:
-> > * _class All_
-> > > Define a list of all resources
-> > * _class MachineData_
-> > > Select all values from data table in PostgreSQL database. 
-> > * _class MachineDataLast_
-> > > Select last 200 values from data table in PostgreSQL database.
-> 4. Add resources to REST API using _add_resource_ method. For more information on adding resources to API, visit _https://flask-restful.readthedocs.io/en/latest/api.html_
-
-> > **NOTE:** _All_, _MachineData_ and _MachineDataLast_ are class names. You can select class names based on your choice.
+> 1. Import _flask, flask_restful, psycopg2, pandas, paho.mqtt.client_ python libraries.
+> 2. Connect to PostgreSQL database using _psycopg2.connect_ function. For more information on this function, visit _https://www.psycopg.org/docs/connection.html_
+> 3. Define Flask application.
+> 4. Define 3 classes inherited from parent class 'Resource', explained as follows:
+> > 1.
+> > 2.
+> > 3.
