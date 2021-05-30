@@ -8,7 +8,7 @@ This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. 
 * subscriber.py collects temperature, pressure, humidity, roll, pitch and yaw values from **Message Queuing Telemetry Transport (MQTT)** broker and sends the values to data table in PostgreSQL database.
 * apiHandler.py defines **Representational State Transfer Application Programming Interfaces (REST API)**.
 * dataRetriever.py retrieves data from data table in PostgreSQL database based on **Uniform Resource Locators (URL)**. 
-* dashboard.py designs and builds the dashboard. 
+* dashboard.py constructs the dashboard. 
 
 The demo is divided into 3 steps to facilitate conceptual understanding. Following are the 3 steps:
 1. Publish and subscribe
