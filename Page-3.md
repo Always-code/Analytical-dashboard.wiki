@@ -1,4 +1,4 @@
-# Client side application
+# Step 2 - Client side application
 
 This section explains 2 python codes required to implement step 2. 
 
