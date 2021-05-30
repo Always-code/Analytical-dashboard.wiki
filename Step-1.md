@@ -1,6 +1,6 @@
-# Publish and subscribe
+# Server side application
 
-This section explains 3 python codes required to complete step 1. 
+This section explains 4 python codes required to complete step 1. 
 
 ### createtable.py
 * This python code is written in Visual Studio Code IDE.
