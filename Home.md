@@ -10,14 +10,14 @@ This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. 
 * dataRetriever.py retrieves data from data table in PostgreSQL database based on **Uniform Resource Locators (URL)**. 
 * dashboard.py constructs the dashboard. 
 
-The demo is divided into 2 steps to facilitate conceptual understanding. Following are the 2 steps:
-1. Server side application
+The demo is implemented in 2 steps, explained as follows:
+1. Server side implementation
 > * sensorDataHandler.py
 > * publisher.py
 > * subscriber.py
 > * apiHandler.py
 
-2. Client side application
+2. Client side implementation
 > * dataRetriever.py
 > * dashboard.py
 
