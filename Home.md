@@ -10,17 +10,15 @@ This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. 
 * dataRetriever.py retrieves data from data table in PostgreSQL database based on **Uniform Resource Locators (URL)**. 
 * dashboard.py constructs the dashboard. 
 
-The demo is divided into 3 steps to facilitate conceptual understanding. Following are the 3 steps:
-1. Publish and subscribe
+The demo is divided into 2 steps to facilitate conceptual understanding. Following are the 2 steps:
+1. Server side application
 > * sensorDataHandler.py
 > * publisher.py
 > * subscriber.py
-
-2. Implement REST API
 > * apiHandler.py
-> * dataRetriever.py
 
-3. Implement dashboard
+2. Client side application
+> * dataRetriever.py
 > * dashboard.py
 
 **NOTE:** _.gitignore_ and _requirements.txt_ are files required to deploy the demo on Heroku cloud.
