@@ -32,7 +32,7 @@ This section explains 4 python codes required to complete step 1.
 > 2. Define MQTT broker.
 > 3. Define MQTT client. This is the client on the subscriber side.
 > 4. Connect MQTT client to MQTT broker.
-> 5. Implement 3 callback functions (_on_connect_, _on_log_, _on_message_). For more information on these functions, refer section 'Functions and API' in this document.
+> 5. Implement 3 callback functions (_on_connect_, _on_log_, _on_message_). For more information on these functions, refer section 'Functions and Classes' in this document.
 > 6. Call _client.loop_start_ function
 > 7. Subscribe to MQTT topic
 > 8. Call _client.loop_stop_ function
@@ -46,5 +46,5 @@ This section explains 4 python codes required to complete step 1.
 > 1. Import _flask, flask_restful, psycopg2, pandas, paho.mqtt.client_ python libraries.
 > 2. Connect to PostgreSQL database using _psycopg2.connect_ function. For more information on this function, visit _https://www.psycopg.org/docs/connection.html_
 > 3. Define Flask application.
-> 4. Define 3 classes (_AllResourceEndpoints_, _MachineData_, _MachineDataLast_) inherited from parent class 'Resource'. For more information on these classes, refer section 'Functions and API' in this document.
+> 4. Define 3 classes (_AllResourceEndpoints_, _MachineData_, _MachineDataLast_) inherited from parent class 'Resource'. For more information on these classes, refer section 'Functions and Classes' in this document.
 > 5. Add resources to API.  
