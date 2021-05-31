@@ -62,3 +62,18 @@ on_message **(client, userdata, message)**
 
 > The _get_ method in this class retrieves last 200 values from data table in PostgreSQL database and returns it in json format. (You can retrieve any number of values. This demo retrieves last 200.)
 
+### SensorData
+SensorData **(start, end)** 
+> This function sends a GET request to the specified URL and retrieves data values from data table in PostgreSQL database depending on the value of response status code.  
+
+> The start and stop parameters define a range of time frames. Values within this range are selected. This function returns a data frame. 
+
+> **Parameters:** 
+> * start : **_int_**, contains start of the time frame.
+> * end : _**int**_, contains end of the time frame.
+
+
+### SensorData200
+SensorData200 **()**
+> This function sends a GET request to the specified URL and retrieves last 200 data values from data table in PostgreSQL database. (You can retrieve any number of values. This demo retrieves last 200.) This function returns a data frame. 
+
