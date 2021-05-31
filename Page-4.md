@@ -60,5 +60,5 @@ on_message **(client, userdata, message)**
 ### MachineDataLast
 > This is a class inherited from parent class 'Resource'.
 
-> The _get_ method in this class retrieves last 200 values from data table in PostgreSQL database and returns it in json format. (You can select last any number of values. This demo selects 200.)
+> The _get_ method in this class retrieves last 200 values from data table in PostgreSQL database and returns it in json format. (You can retrieve any number of values. This demo retrieves last 200.)
 
