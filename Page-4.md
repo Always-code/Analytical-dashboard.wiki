@@ -79,28 +79,55 @@ SensorData200 **()**
 
 ### sensor__temperature__container
 sensor__temperature__container **(interval,value,secondvalue)**
-> This function defines the layout for temperature versus time graph and plots the temperature values from data table in PoatgreSQL database against time. 
-
-> This function shows control limits on the graph and marks data violators. 
+> This function plots the temperature values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
-> * interval : **_int_**, contains the interval after which the graph needs to be updated.
+> * interval : **_int_**, contains the graph update interval.
 > * value : _**float**_, lower control limit value selected by the user.
 > * secondvalue : **_float_**, upper control limit value selected by the user. 
 
 
 ### sensor__pressure__container
 sensor__pressure__container **(interval,value,secondvalue)**
+> This function plots the pressure values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+
+> **Parameters:** 
+> * interval : **_int_**, contains the graph update interval.
+> * value : _**float**_, lower control limit value selected by the user.
+> * secondvalue : **_float_**, upper control limit value selected by the user.
 
 ### sensor__humidity__container
 sensor__humidity__container **(interval,value,secondvalue)**
+> This function plots the humidity values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+
+> **Parameters:** 
+> * interval : **_int_**, contains the graph update interval.
+> * value : _**float**_, lower control limit value selected by the user.
+> * secondvalue : **_float_**, upper control limit value selected by the user.
 
 ### sensor__pitch__container
 sensor__pitch__container **(interval,value,secondvalue)**
+> This function plots the pitch values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+
+> **Parameters:** 
+> * interval : **_int_**, contains the graph update interval.
+> * value : _**float**_, lower control limit value selected by the user.
+> * secondvalue : **_float_**, upper control limit value selected by the user.
 
 ### sensor__roll__container
 sensor__roll__container **(interval,value,secondvalue)**
+> This function plots the roll values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+
+> **Parameters:** 
+> * interval : **_int_**, contains the graph update interval.
+> * value : _**float**_, lower control limit value selected by the user.
+> * secondvalue : **_float_**, upper control limit value selected by the user.
 
 ### sensor__yaw__container
 sensor__yaw__container **(interval,value,secondvalue)**
+> This function plots the yaw values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
 
+> **Parameters:** 
+> * interval : **_int_**, contains the graph update interval.
+> * value : _**float**_, lower control limit value selected by the user.
+> * secondvalue : **_float_**, upper control limit value selected by the user.
