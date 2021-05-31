@@ -42,3 +42,6 @@ on_message **(client, userdata, message)**
 > * message : **_class with members topic, payload, qos, retain_**. This is an instance of MQTT message.
 
 > **NOTE:** For more information on this callback function, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
+
+### AllResourceEngpoints
+
