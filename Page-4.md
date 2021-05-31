@@ -1,6 +1,6 @@
-# Functions and API
+# Functions and Classes
 
-This section describes the functions and API used in this demo. 
+This section describes the functions and Classes used in this demo. 
 
 ### on_connect
 on_connect **(client,userdata,flags,rc)**
@@ -43,5 +43,22 @@ on_message **(client, userdata, message)**
 
 > **NOTE:** For more information on this callback function, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
 
-### AllResourceEngpoints
+### AllResourceEndpoints
+> This is a class inherited from parent class 'Resource'.
+
+> Consists of _get_ method. 
+ 
+> The _get_ method in this class returns a list of all resource endpoints used in this demo. 
+
+### MachineData
+> This is a class inherited from parent class 'Resource'.
+
+> Consists of _get_ method with _start_ and _stop_ parameters. Both are user inputs and must be integers. 
+
+> The _get_ method in this class retrieves data within _start_ and _stop_ range from data table in PostgreSQL database and returns it in json format.
+
+### MachineDataLast
+> This is a class inherited from parent class 'Resource'.
+
+> The _get_ method in this class retrieves last 200 values from data table in PostgreSQL database and returns it in json format. (You can select last any number of values. This demo selects 200.)
 
