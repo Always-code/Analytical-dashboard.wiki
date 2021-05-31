@@ -1,6 +1,6 @@
 # Overview
 
-This document explains the python code required to build and run the analytical dashboard in python. This document also explains the layout and user-interactive elements in the analytical dashboard. To build and run the dashboard refer to the user guide provided with this demo.
+This document explains the python code required to build and run the analytical dashboard in python. To build and run the dashboard refer to the user guide provided with this demo.
 
 This demo uses Visual Studio Code **Integrated Development Environment (IDE)**. This demo contains 6 python files. Each python file is a python code that accomplishes a specific function, explained as follows:
 * sensorDataHandler.py creates a data table in PostgreSQL database. 
