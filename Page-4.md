@@ -1,6 +1,6 @@
 # Functions and Classes
 
-This section describes the functions and Classes used in this demo. 
+This section describes the functions and classes used in this demo. 
 
 ### on_connect
 on_connect **(client,userdata,flags,rc)**
@@ -10,7 +10,7 @@ on_connect **(client,userdata,flags,rc)**
 
 > **Parameters:** 
 > * client : **_str_**,client instance for this callback.
-> * userdata : _**as defined by the user**_, contains user defined data.
+> * userdata : _**as defined by the user**_, contains user-defined data.
 > * flags : **_dict_**, response flags set by the broker.
 > * rc : **_int_**, contains the connection result.
 
@@ -46,25 +46,25 @@ on_message **(client, userdata, message)**
 ### AllResourceEndpoints
 > This is a class inherited from parent class 'Resource'.
 
-> Consists of _get_ method. 
+> Contains _get_ method. 
  
 > The _get_ method in this class returns a list of all resource endpoints used in this demo. 
 
 ### MachineData
 > This is a class inherited from parent class 'Resource'.
 
-> Consists of _get_ method with _start_ and _stop_ parameters. Both are user inputs and must be integers. 
+> Contains_get_ method with _start_ and _stop_ parameters. Both the parameters are user inputs and must be integers. 
 
-> The _get_ method in this class retrieves data within _start_ and _stop_ range from data table in PostgreSQL database and returns it in json format.
+> The _get_ method in this class retrieves data from PostgreSQL data table within _start_ and _stop_ range and returns it in json format.
 
 ### MachineDataLast
 > This is a class inherited from parent class 'Resource'.
 
-> The _get_ method in this class retrieves last 200 values from data table in PostgreSQL database and returns it in json format. (You can retrieve any number of values. This demo retrieves last 200.)
+> The _get_ method in this class retrieves last 200 values from PostgreSQL data table and returns it in json format. (You can retrieve any number of values. This demo retrieves last 200.)
 
 ### SensorData
 SensorData **(start, end)** 
-> This function sends a GET request to the specified URL and retrieves data values from data table in PostgreSQL database depending on the value of response status code.  
+> This function sends a GET request to the specified URL and retrieves data values PostgreSQL data table depending on the value of response status code.  
 
 > The start and stop parameters define a range of time frames. Values within this range are selected. This function returns a data frame. 
 
@@ -75,59 +75,59 @@ SensorData **(start, end)**
 
 ### SensorData200
 SensorData200 **()**
-> This function sends a GET request to the specified URL and retrieves last 200 data values from data table in PostgreSQL database. (You can retrieve any number of values. This demo retrieves last 200.) This function returns a data frame. 
+> This function sends a GET request to the specified URL and retrieves last 200 data values from PostgreSQL data table. (You can retrieve any number of values. This demo retrieves last 200.) This function returns a data frame. 
 
 ### sensor__temperature__container
 sensor__temperature__container **(interval,value,secondvalue)**
-> This function plots the temperature values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the temperature values from PostgreSQL data table against time. This function defines the layout for the temperature versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user. 
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user. 
 
 
 ### sensor__pressure__container
 sensor__pressure__container **(interval,value,secondvalue)**
-> This function plots the pressure values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the pressure values from PostgreSQL data table against time. This function defines the layout for the pressure versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user.
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user.
 
 ### sensor__humidity__container
 sensor__humidity__container **(interval,value,secondvalue)**
-> This function plots the humidity values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the humidity values from PostgreSQL data table against time. This function defines the layout for the humidity versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user.
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user.
 
 ### sensor__pitch__container
 sensor__pitch__container **(interval,value,secondvalue)**
-> This function plots the pitch values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the pitch values from PostgreSQL data table against time. This function defines the layout for the pitch versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user.
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user.
 
 ### sensor__roll__container
 sensor__roll__container **(interval,value,secondvalue)**
-> This function plots the roll values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the roll values from PostgreSQL data table against time. This function defines the layout for the roll versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user.
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user.
 
 ### sensor__yaw__container
 sensor__yaw__container **(interval,value,secondvalue)**
-> This function plots the yaw values from data table in PostgreSQL database against time. It defines the layout for this graph, shows control limits on the graph and marks data violators. 
+> This function plots the yaw values from PostgreSQL data table against time. This function defines the layout for the yaw versus time graph, shows control limits on the graph and marks data violators. 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
-> * value : _**float**_, lower control limit value selected by the user.
-> * secondvalue : **_float_**, upper control limit value selected by the user.
+> * value : _**float**_, contains value of lower control limit selected by the user.
+> * secondvalue : **_float_**, contains value of upper control limit selected by the user.
