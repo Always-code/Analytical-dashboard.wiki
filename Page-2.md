@@ -34,9 +34,9 @@ This section explains 4 python codes required to complete step 1.
 > 3. Define MQTT client. This is the client on the subscriber side.
 > 4. Connect MQTT client to MQTT broker.
 > 5. Implement 3 callback functions (_on_connect_, _on_log_, _on_message_). For more information on these functions, refer section 'Functions and Classes' in this document.
-> 6. Call _client.loop_start_ function.
+> 6. Implement _client.loop_start_ method. (This method starts the loop by calling the built-in loop() function which reads the receive and send buffers.)
 > 7. Subscribe to MQTT topic.
-> 8. Call _client.loop_stop_ function.
+> 8. Implement _client.loop_stop_ method. (This method stops the loop.)
 
 > >**NOTE:** For more information on MQTT callbacks, visit _https://www.eclipse.org/paho/index.php?page=clients/python/docs/index.php_
 
