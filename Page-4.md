@@ -46,14 +46,12 @@ on_message **(client, userdata, message)**
 ### AllResourceEndpoints
 > This is a class inherited from parent class 'Resource'.
 
-> Contains _get_ method. 
- 
 > The _get_ method in this class returns a list of all resource endpoints used in this demo. 
 
 ### MachineData
 > This is a class inherited from parent class 'Resource'.
 
-> Contains_get_ method with _start_ and _stop_ parameters. Both the parameters are user inputs and must be integers. 
+> Contains _get_ method with _start_ and _stop_ parameters. Both the parameters are user inputs and must be integers. 
 
 > The _get_ method in this class retrieves data from PostgreSQL data table within _start_ and _stop_ range and returns it in json format.
 
@@ -64,7 +62,7 @@ on_message **(client, userdata, message)**
 
 ### SensorData
 SensorData **(start, end)** 
-> This function sends a GET request to the specified URL and retrieves data values PostgreSQL data table depending on the value of response status code.  
+> This function sends a GET request to the specified URL and retrieves data values from PostgreSQL data table depending on the value of response status code.  
 
 > The start and stop parameters define a range of time frames. Values within this range are selected. This function returns a data frame. 
 
@@ -79,7 +77,7 @@ SensorData200 **()**
 
 ### sensor__temperature__container
 sensor__temperature__container **(interval,value,secondvalue)**
-> This function plots the temperature values from PostgreSQL data table against time. This function defines the layout for the temperature versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the temperature values from PostgreSQL data table against time. This function defines the layout for the temperature versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
@@ -89,7 +87,7 @@ sensor__temperature__container **(interval,value,secondvalue)**
 
 ### sensor__pressure__container
 sensor__pressure__container **(interval,value,secondvalue)**
-> This function plots the pressure values from PostgreSQL data table against time. This function defines the layout for the pressure versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the pressure values from PostgreSQL data table against time. This function defines the layout for the pressure versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
@@ -98,7 +96,7 @@ sensor__pressure__container **(interval,value,secondvalue)**
 
 ### sensor__humidity__container
 sensor__humidity__container **(interval,value,secondvalue)**
-> This function plots the humidity values from PostgreSQL data table against time. This function defines the layout for the humidity versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the humidity values from PostgreSQL data table against time. This function defines the layout for the humidity versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
@@ -107,7 +105,7 @@ sensor__humidity__container **(interval,value,secondvalue)**
 
 ### sensor__pitch__container
 sensor__pitch__container **(interval,value,secondvalue)**
-> This function plots the pitch values from PostgreSQL data table against time. This function defines the layout for the pitch versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the pitch values from PostgreSQL data table against time. This function defines the layout for the pitch versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
@@ -116,7 +114,7 @@ sensor__pitch__container **(interval,value,secondvalue)**
 
 ### sensor__roll__container
 sensor__roll__container **(interval,value,secondvalue)**
-> This function plots the roll values from PostgreSQL data table against time. This function defines the layout for the roll versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the roll values from PostgreSQL data table against time. This function defines the layout for the roll versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
@@ -125,7 +123,7 @@ sensor__roll__container **(interval,value,secondvalue)**
 
 ### sensor__yaw__container
 sensor__yaw__container **(interval,value,secondvalue)**
-> This function plots the yaw values from PostgreSQL data table against time. This function defines the layout for the yaw versus time graph, shows control limits on the graph and marks data violators. 
+> This function plots the yaw values from PostgreSQL data table against time. This function defines the layout for the yaw versus time graph, shows control limits on the graph and marks data violators. (Data violators are data points that fall outside either the upper control limit value or the lower control limit value.) 
 
 > **Parameters:** 
 > * interval : **_int_**, contains the graph update interval.
