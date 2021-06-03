@@ -48,4 +48,6 @@ This section explains 4 python codes required to complete step 1.
 > 2. Connect to PostgreSQL database using _psycopg2.connect_ function. For more information on this function, visit _https://www.psycopg.org/docs/connection.html_
 > 3. Define Flask application.
 > 4. Define 3 classes (_AllResourceEndpoints_, _MachineData_, _MachineDataLast_) inherited from parent class 'Resource'. For more information on these classes, refer section 'Functions and Classes' in this document.
-> 5. Add resources to API.  
+> 5. Add resources to API. 
+
+> **NOTE:** _AllResourceEndpoints_, _MachineData_, _MachineDataLast_ are class names. You can select your own class names. 
