@@ -1,6 +1,6 @@
 # Functions and Classes
 
-This section describes the functions and classes used in this demo. 
+This section describes the functions and classes used in this demo.  
 
 ### on_connect
 on_connect **(client,userdata,flags,rc)**
